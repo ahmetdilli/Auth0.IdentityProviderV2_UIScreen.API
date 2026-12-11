@@ -11,7 +11,7 @@ namespace Auth0.IdentityProviderV2_UIScreen.API
             {
                 c.SwaggerDoc("v1", new OpenApiInfo { Title = "Auth0 Identity Provider API", Version = "v1" });
 
-                c.AddSecurityDefinition("Auth0-UI", new OpenApiSecurityScheme
+                c.AddSecurityDefinition("Auth0-UI", new OpenApiSecurityScheme  // Buradaki schema Name: Auth0-UI adı ile aşağıda OpenApiSecuritySchemeReference içerisinde verilen aynı olmalı!
                 {
                     Type = SecuritySchemeType.OAuth2,
                     Flows = new OpenApiOAuthFlows
